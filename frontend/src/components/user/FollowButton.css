@@ -1,0 +1,52 @@
+.follow-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.45rem 1.1rem;
+  border-radius: 9999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  border: 1px solid transparent;
+  font-family: inherit;
+  transition: all 150ms ease;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.follow-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.follow-btn-follow {
+  background: #e8b86d;
+  color: #0f0e0c;
+  border-color: #e8b86d;
+}
+.follow-btn-follow:hover:not(:disabled) {
+  background: #f0c882;
+  box-shadow: 0 0 16px rgba(232,184,109,0.25);
+}
+
+.follow-btn-pending {
+  background: #222018;
+  color: #9a9488;
+  border-color: #333128;
+}
+.follow-btn-pending:hover:not(:disabled) {
+  background: rgba(224,108,117,0.15);
+  color: #e06c75;
+  border-color: #e06c75;
+}
+
+.follow-btn-unfollow {
+  background: transparent;
+  color: #9a9488;
+  border-color: #333128;
+}
+.follow-btn-unfollow:hover:not(:disabled) {
+  background: rgba(224,108,117,0.15);
+  color: #e06c75;
+  border-color: #e06c75;
+}
+
+.follow-btn-sm { padding: 0.28rem 0.75rem; font-size: 0.7rem; }
+.follow-btn-lg { padding: 0.6rem 1.5rem; font-size: 0.85rem; }

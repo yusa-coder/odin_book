@@ -1,0 +1,74 @@
+/* variables.css */
+:root {
+  /* Colors — warm editorial palette */
+  --color-bg: #0f0e0c;
+  --color-bg-card: #1a1916;
+  --color-bg-elevated: #222018;
+  --color-bg-input: #2a2825;
+  --color-border: #333128;
+  --color-border-subtle: #252320;
+
+  --color-text: #f0ece3;
+  --color-text-secondary: #9a9488;
+  --color-text-muted: #5a5650;
+
+  --color-accent: #e8b86d;
+  --color-accent-hover: #f0c882;
+  --color-accent-muted: rgba(232, 184, 109, 0.12);
+  --color-accent-dim: rgba(232, 184, 109, 0.06);
+
+  --color-danger: #e06c75;
+  --color-danger-muted: rgba(224, 108, 117, 0.15);
+  --color-success: #7eb88a;
+  --color-success-muted: rgba(126, 184, 138, 0.15);
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'DM Sans', 'Helvetica Neue', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --text-xs: 0.72rem;
+  --text-sm: 0.85rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+  --text-4xl: 2.75rem;
+  --text-5xl: 3.75rem;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.4);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.5);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.6);
+  --shadow-accent: 0 0 24px rgba(232, 184, 109, 0.15);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+
+  /* Layout */
+  --navbar-height: 60px;
+  --sidebar-width: 280px;
+  --content-max: 640px;
+}

@@ -1,0 +1,27 @@
+.users-header {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; margin-bottom: 24px; flex-wrap: wrap;
+  animation: fadeIn 0.3s ease;
+}
+.users-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.5rem; font-weight: 700;
+  letter-spacing: -0.02em; color: #f0ece3;
+}
+.users-search-wrap { position: relative; width: 260px; }
+.users-search-icon {
+  position: absolute; left: 10px; top: 50%;
+  transform: translateY(-50%); color: #5a5650;
+  pointer-events: none; font-size: 0.85rem;
+}
+.users-search {
+  background: #2a2825; border: 1px solid #333128;
+  border-radius: 9999px; color: #f0ece3;
+  font-size: 0.85rem; padding: 0.5rem 0.85rem 0.5rem 2rem;
+  width: 100%; outline: none; font-family: inherit;
+  transition: border-color 150ms ease;
+}
+.users-search::placeholder { color: #5a5650; }
+.users-search:focus { border-color: #e8b86d; }
+.users-count { font-size: 0.72rem; color: #5a5650; margin-bottom: 16px; }
+.users-grid { display: flex; flex-direction: column; gap: 12px; }

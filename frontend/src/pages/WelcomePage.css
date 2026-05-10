@@ -1,0 +1,166 @@
+.welcome {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #0f0e0c;
+}
+
+.welcome-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 32px;
+  z-index: 10;
+}
+
+.welcome-logo {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #e8b86d;
+  letter-spacing: -0.02em;
+}
+.welcome-logo span { color: #9a9488; font-style: italic; font-weight: 400; }
+
+.welcome-nav-links { display: flex; align-items: center; gap: 12px; }
+
+.welcome-hero {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 64px 24px 40px;
+  position: relative;
+}
+.welcome-hero::before {
+  content: '';
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 600px;
+  height: 300px;
+  background: radial-gradient(ellipse, rgba(232,184,109,0.07) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.welcome-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0.3rem 1rem;
+  border-radius: 9999px;
+  background: rgba(232,184,109,0.12);
+  border: 1px solid rgba(232,184,109,0.2);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #e8b86d;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  animation: fadeIn 0.5s ease;
+}
+
+.welcome-headline {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.5rem, 6vw, 3.75rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: #f0ece3;
+  max-width: 700px;
+  margin-bottom: 24px;
+  animation: fadeIn 0.6s ease 0.05s both;
+}
+.welcome-headline em { color: #e8b86d; font-style: italic; }
+
+.welcome-sub {
+  font-size: 1.125rem;
+  color: #9a9488;
+  max-width: 480px;
+  line-height: 1.7;
+  margin-bottom: 40px;
+  animation: fadeIn 0.6s ease 0.1s both;
+}
+
+.welcome-cta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  animation: fadeIn 0.6s ease 0.15s both;
+}
+
+.welcome-guest-link {
+  font-size: 0.85rem;
+  color: #5a5650;
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-family: inherit;
+  transition: color 150ms ease;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.welcome-guest-link:hover { color: #9a9488; }
+
+.welcome-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  padding: 32px;
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+  animation: fadeIn 0.7s ease 0.2s both;
+}
+
+.feature-card {
+  background: #1a1916;
+  border: 1px solid #252320;
+  border-radius: 16px;
+  padding: 20px;
+  transition: border-color 250ms ease, transform 250ms ease;
+}
+.feature-card:hover { border-color: #333128; transform: translateY(-2px); }
+.feature-icon { font-size: 1.6rem; margin-bottom: 12px; display: block; color: #e8b86d; }
+.feature-title { font-weight: 600; font-size: 0.85rem; color: #f0ece3; margin-bottom: 4px; }
+.feature-desc { font-size: 0.72rem; color: #5a5650; line-height: 1.6; }
+
+.welcome-preview {
+  background: #1a1916;
+  border-top: 1px solid #252320;
+  padding: 32px;
+  text-align: center;
+}
+.welcome-preview-label {
+  font-size: 0.72rem;
+  color: #5a5650;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 20px;
+}
+.welcome-preview-cards { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+.welcome-preview-card {
+  background: #222018;
+  border: 1px solid #252320;
+  border-radius: 16px;
+  padding: 16px;
+  width: 260px;
+  text-align: left;
+  opacity: 0.75;
+}
+.preview-card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+.preview-avatar {
+  width: 32px; height: 32px; border-radius: 50%;
+  background: rgba(232,184,109,0.12);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.75rem; color: #e8b86d; font-weight: 700; flex-shrink: 0;
+}
+.preview-name { font-size: 0.72rem; font-weight: 600; color: #f0ece3; }
+.preview-handle { font-size: 0.68rem; color: #5a5650; }
+.preview-content { font-size: 0.72rem; color: #9a9488; line-height: 1.5; margin-bottom: 12px; }
+.preview-actions { display: flex; gap: 12px; font-size: 0.68rem; color: #5a5650; }

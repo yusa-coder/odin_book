@@ -1,0 +1,18 @@
+.feed-header {
+  margin-bottom: var(--space-6);
+  animation: fadeIn 0.3s ease;
+}
+
+.feed-title {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-1);
+  color: var(--color-text);
+}
+
+.feed-sub {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}

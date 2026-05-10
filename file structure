@@ -1,0 +1,159 @@
+frontend/
+├── public/
+│   ├── favicon.ico
+│   └── default-avatar.png
+│
+├── src/
+│   ├── styles/
+│   │   ├── index.css              # reset + imports
+│   │   ├── variables.css          # --color-*, --space-*
+│   │   └── utilities.css          # flex, grid helpers
+│   │
+│   ├── components/
+│   │   ├── layout/
+│   │   │   ├── PageLayout.jsx     # wraps authed pages
+│   │   │   ├── PageLayout.css
+│   │   │   ├── Navbar.jsx
+│   │   │   ├── Navbar.css
+│   │   │   ├── Sidebar.jsx        # suggested users
+│   │   │   └── Sidebar.css
+│   │   │
+│   │   ├── post/
+│   │   │   ├── PostCard.jsx       # author + content + likes
+│   │   │   ├── PostCard.css
+│   │   │   ├── PostForm.jsx
+│   │   │   ├── PostForm.css
+│   │   │   ├── PostList.jsx
+│   │   │   ├── LikeButton.jsx     # optimistic UI
+│   │   │   └── LikeButton.css
+│   │   │
+│   │   ├── comment/
+│   │   │   ├── CommentList.jsx
+│   │   │   ├── CommentForm.jsx
+│   │   │   └── Comment.css
+│   │   │
+│   │   ├── user/
+│   │   │   ├── UserCard.jsx
+│   │   │   ├── UserCard.css
+│   │   │   ├── FollowButton.jsx  # follow / pending / unfollow
+│   │   │   └── FollowButton.css
+│   │   │
+│   │   └── ui/
+│   │       ├── Avatar.jsx
+│   │       ├── Button.jsx
+│   │       ├── Input.jsx
+│   │       ├── Modal.jsx
+│   │       ├── Spinner.jsx
+│   │       └── ui.css
+│   │
+│   ├── pages/
+│   │   ├── WelcomePage.jsx        # hero, features, preview
+│   │   ├── WelcomePage.css
+│   │   ├── LoginPage.jsx          # split panel layout
+│   │   ├── LoginPage.css
+│   │   ├── RegisterPage.jsx       # split panel layout
+│   │   ├── RegisterPage.css
+│   │   ├── FeedPage.jsx           # self + following posts
+│   │   ├── FeedPage.css
+│   │   ├── UsersPage.jsx          # all users index
+│   │   ├── UsersPage.css
+│   │   ├── ProfilePage.jsx        # photo + bio + posts
+│   │   ├── ProfilePage.css
+│   │   ├── EditProfilePage.jsx
+│   │   └── NotFoundPage.jsx
+│   │
+│   ├── hooks/
+│   │   ├── useAuth.js
+│   │   ├── usePosts.js
+│   │   ├── useUsers.js
+│   │   └── useProfile.js
+│   │
+│   ├── context/
+│   │   └── AuthContext.jsx        # user, token, login, logout
+│   │
+│   ├── services/
+│   │   ├── api.js                 # base URL + auth header
+│   │   ├── auth.service.js        # login, register, guest
+│   │   ├── post.service.js
+│   │   ├── user.service.js
+│   │   └── profile.service.js
+│   │
+│   ├── utils/
+│   │   ├── gravatar.js
+│   │   └── formatDate.js
+│   │
+│   ├── router/
+│   │   ├── ProtectedRoute.jsx     # redirect → /login
+│   │   └── PublicRoute.jsx        # redirect → /feed if authed
+│   │
+│   ├── App.jsx                    # all routes defined here
+│   │
+│   └── main.jsx
+│
+├── vite.config.js
+├── package.json
+└── .env                           # VITE_API_URL                                                                                    
+
+
+
+backend/
+├── server.js                      # http.listen
+├── app.js                         # express setup + middleware
+│
+├── config/
+│   ├── db.js                      # Prisma client singleton
+│   ├── passport.js                # JWT strategy
+│   └── cloudinary.js              # SDK init (extra credit)
+│
+├── routes/
+│   ├── index.js                   # mounts all at /api
+│   ├── auth.routes.js             # /login /register /guest
+│   ├── post.routes.js             # CRUD, like, comment
+│   ├── user.routes.js             # list, follow, unfollow
+│   └── profile.routes.js          # get/put profile, avatar
+│
+├── controllers/
+│   ├── auth.controller.js         # register, login, guest
+│   ├── post.controller.js
+│   ├── user.controller.js
+│   └── profile.controller.js
+│
+├── services/
+│   ├── auth.service.js            # bcrypt, JWT sign, guest
+│   ├── post.service.js            # feed = self + following
+│   ├── user.service.js            # follow/pending logic
+│   └── profile.service.js
+│
+├── middleware/
+│   ├── authenticate.js            # passport.authenticate('jwt')
+│   ├── errorHandler.js            # global error middleware
+│   └── upload.js                  # multer → Cloudinary
+│
+├── utils/
+│   ├── jwt.js                     # signToken, verifyToken
+│   ├── hash.js                    # bcrypt helpers
+│   ├── gravatar.js
+│   └── logger.js
+│
+├── prisma/
+│   ├── schema.prisma              # User, Post, Comment,
+│   │                              # Like, Follow models
+│   ├── seed.js                    # faker → fake users + posts
+│   └── migrations/
+│       └── 20240101_init/
+│           └── migration.sql
+│
+├── tests/
+│   ├── auth.test.js
+│   ├── post.test.js
+│   ├── user.test.js
+│   └── jest.config.js
+│
+├── package.json
+└── .env                           # DATABASE_URL, JWT_SECRET, PORT 
+
+
+
+
+
+
