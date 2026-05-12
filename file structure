@@ -157,3 +157,11 @@ backend/
 
 
 
+npm install -g vercel
+
+vercel login
+
+vercel
+
+# for production deploy
+vercel --prod

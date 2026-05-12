@@ -1,4 +1,3 @@
-// components/layout/Navbar.jsx
 import { NavLink, useNavigate } from 'react-router-dom';
 import { useAuth } from '../../context/AuthContext';
 import Avatar from '../ui/Avatar';
@@ -21,6 +20,12 @@ const UsersIcon = () => (
   </svg>
 );
 
+const MsgIcon = () => (
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+  </svg>
+);
+
 const Navbar = () => {
   const { user, logout } = useAuth();
   const navigate = useNavigate();
@@ -37,32 +42,23 @@ const Navbar = () => {
       </NavLink>
 
       <div className="navbar-nav">
-        <NavLink
-          to="/feed"
-          className={({ isActive }) => `navbar-link ${isActive ? 'active' : ''}`}
-        >
+        <NavLink to="/feed" className={({ isActive }) => `navbar-link ${isActive ? 'active' : ''}`}>
           <HomeIcon /> Feed
         </NavLink>
-        <NavLink
-          to="/users"
-          className={({ isActive }) => `navbar-link ${isActive ? 'active' : ''}`}
-        >
+        <NavLink to="/users" className={({ isActive }) => `navbar-link ${isActive ? 'active' : ''}`}>
           <UsersIcon /> People
+        </NavLink>
+        <NavLink to="/messages" className={({ isActive }) => `navbar-link ${isActive ? 'active' : ''}`}>
+          <MsgIcon /> Messages
         </NavLink>
       </div>
 
       <div className="navbar-actions">
         <NavLink to={`/profile/${user?.id}`} className="navbar-user">
-          <Avatar
-            src={user?.profile?.avatarUrl}
-            alt={user?.username}
-            size="sm"
-          />
+          <Avatar src={user?.profile?.avatarUrl} alt={user?.username} size="sm" />
           <span className="navbar-username">{user?.profile?.displayName || user?.username}</span>
         </NavLink>
-        <Button variant="ghost" size="sm" onClick={handleLogout}>
-          Logout
-        </Button>
+        <Button variant="ghost" size="sm" onClick={handleLogout}>Logout</Button>
       </div>
     </nav>
   );
